@@ -1,0 +1,60 @@
+# Assets Papkasi - Rasm Yo'riqnomasi
+
+Bu papkada sayt uchun zarur bo'lgan rasmlar joylashishi kerak.
+
+## Kerakli Rasmlar Ro'yxati:
+
+### Header
+- **rais-photo.jpg** - Mahalla rais rasmi (70x70px, yumaloq)
+- **rais-full.jpg** - Mahalla rais to'liq rasmi (180x180px)
+
+### Hero Section
+- **hero-bg.jpg** - Asosiy sahifa fon rasmi (1920x400px)
+
+### Yangiliklar (News)
+- **news1.jpg** - Yangi bog'cha rasmi (400x220px)
+- **news2.jpg** - Hashar kuni rasmi (400x220px)
+- **news3.jpg** - Sport musobaqalari rasmi (400x220px)
+
+### Galereya (Gallery)
+- **gallery1.jpg** - Mahalla binosi (600x400px)
+- **gallery2.jpg** - Mahalla maydoni (600x400px)
+- **gallery3.jpg** - Mahalla tadbirlari (600x400px)
+- **gallery4.jpg** - Sport maydonchalari (600x400px)
+- **gallery5.jpg** - Bog'lar va parklar (600x400px)
+- **gallery6.jpg** - Mahalla aholisi (600x400px)
+
+## Rasm Tavsiyalari:
+
+1. **Format**: JPG yoki PNG
+2. **Sifat**: Yuqori sifatli, lekin optimallashtirilgan (100KB dan kam)
+3. **Rang**: To'q ranglar, yaxshi yoritilgan
+4. **Kontent**: Mahalla hayoti, tadbirlar, binolar
+
+## Rasm Olish Yo'llari:
+
+1. **Mahalla rasmlarini o'zingiz oling** - Eng yaxshi variant
+2. **Bepul rasm saytlari**:
+   - Unsplash.com
+   - Pexels.com
+   - Pixabay.com
+3. **AI bilan yaratish**:
+   - DALL-E
+   - Midjourney
+   - Stable Diffusion
+
+## Placeholder Rasmlar
+
+Hozircha placeholder (namunaviy) rasmlar kerak bo'lsa, quyidagi xizmatdan foydalanishingiz mumkin:
+- https://placehold.co/600x400 - o'lchamni o'zingiz belgilaysiz
+
+## Muhim Eslatmalar:
+
+- Rasmlar yuqori sifatli bo'lishi kerak
+- Barcha rasmlar mahalla hayotiga oid bo'lishi kerak
+- Rasm nomlari yuqoridagi ro'yxatga to'g'ri mos kelishi kerak
+- Rasmlarni assets papkasiga joylashtiring
+
+---
+
+**Saytni ochish uchun**: `index.html` faylini brauzerda oching
